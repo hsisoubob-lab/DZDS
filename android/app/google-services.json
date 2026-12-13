@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897000020307",
+    "project_id": "dzds-aad24",
+    "storage_bucket": "dzds-aad24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897000020307:android:e43f14976048ff76e929a6",
+        "android_client_info": {
+          "package_name": "com.example.dzds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXyUlgYIorX1pvC33dO4NEub-4WdlKTCc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
